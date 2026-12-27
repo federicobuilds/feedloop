@@ -1,5 +1,9 @@
 # feedloop
 
+<p align="center">
+  <img src="docs/brand/feedloop-logo.png" alt="feedloop" width="640">
+</p>
+
 feedloop is a self-contained recommendation brain. It ranks items, learns a
 taste profile from what a user was shown, looked at, watched, rated and
 skipped, journals every event to an append-only evidence ledger, attributes
